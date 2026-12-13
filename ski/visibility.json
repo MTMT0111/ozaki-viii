@@ -1,0 +1,7 @@
+{
+  "rays": 864,
+  "occlusions": 0,
+  "outside_frame": 0,
+  "edge_samples": 64512,
+  "minimum_gap_m": 0.0032033920288085938
+}

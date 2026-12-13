@@ -1,0 +1,25 @@
+{
+  "test_frames": 144,
+  "times_evaluated": 1147,
+  "ski_probes_per_time": 4032,
+  "minimum_gap_m_frame_ski": [
+    0.0008544200948676917,
+    128.375,
+    1
+  ],
+  "min_camera_height_m": 0.9816401031505002,
+  "median_nonflight_nearest_contact_m": 0.0034772175254007155,
+  "largest_nonflight_nearest_contact_m": 0.007775513481831808,
+  "negative_gap_count": 0,
+  "min_visible_tip_fraction_frame_ski": [
+    0.08549440834370714,
+    144.125,
+    1
+  ],
+  "max_visible_tip_fraction_frame_ski": [
+    0.3292329971331635,
+    50.875,
+    1
+  ],
+  "tip_outside_count": 0
+}
